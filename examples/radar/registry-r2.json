@@ -1,0 +1,58 @@
+{
+  "topic": "pump-guides",
+  "baseline": "round-2",
+  "assets": [
+    {
+      "id": "PT-001",
+      "aliases": [],
+      "keys": [
+        "aqlm-fqsc-pumptrack"
+      ],
+      "title": "Guide d’aménagement, d’encadrement et de sécurité des pumptracks",
+      "origin": "round-1",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "PT-002",
+      "aliases": [],
+      "keys": [
+        "alianca-caderno"
+      ],
+      "title": "Caderno Técnico de Pump Tracks",
+      "origin": "round-1",
+      "sources": [
+        "S2"
+      ]
+    },
+    {
+      "id": "PT-003",
+      "aliases": [],
+      "keys": [
+        "velo-quebec-veloparcs"
+      ],
+      "title": "Guide d’aménagement et d’exploitation des véloparcs",
+      "origin": "round-2",
+      "sources": [
+        "S3"
+      ]
+    }
+  ],
+  "sources": {
+    "S1": {
+      "url": "https://www.guides-sports-loisirs.ca/pumptrack/wp-content/uploads/sites/22/2024/06/GSL_Pumptrack_FicheComplete.pdf",
+      "locator": "Introduction / Objectif et domaine d’application",
+      "revision": "2024-06"
+    },
+    "S2": {
+      "url": "https://aliancabike.org.br/cadernopumptrack/",
+      "locator": "Download do caderno técnico；原件第 1–2 页",
+      "revision": "2023-03"
+    },
+    "S3": {
+      "url": "https://www.guides-sports-loisirs.ca/veloparcs/wp-content/uploads/sites/6/2024/12/VQ_Veloparcs_Guide-amenagement-exploitation_2024.pdf",
+      "locator": "封面和目录中 Les pumptracks 部分"
+    }
+  }
+}

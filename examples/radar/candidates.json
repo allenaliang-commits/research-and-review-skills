@@ -1,0 +1,17 @@
+{
+  "topic": "pump-guides",
+  "candidates": [
+    {
+      "label": "带页码的专项指南链接",
+      "identity_key": "aqlm-fqsc-pumptrack",
+      "url": "https://www.guides-sports-loisirs.ca/pumptrack/wp-content/uploads/sites/22/2024/06/GSL_Pumptrack_FicheComplete.pdf#page=3",
+      "revision": "2024-06"
+    },
+    {
+      "label": "自行车公园综合指南",
+      "identity_key": "velo-quebec-veloparcs",
+      "url": "https://www.guides-sports-loisirs.ca/veloparcs/wp-content/uploads/sites/6/2024/12/VQ_Veloparcs_Guide-amenagement-exploitation_2024.pdf",
+      "locator": "封面和目录中 Les pumptracks 部分"
+    }
+  ]
+}

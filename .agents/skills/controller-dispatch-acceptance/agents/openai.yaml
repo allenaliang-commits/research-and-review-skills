@@ -1,0 +1,4 @@
+interface:
+  display_name: "总控｜任务分发与交付验收"
+  short_description: "按难度分配任务和模型，控制上下文，以版本绑定证据完成返修与验收"
+  default_prompt: "使用 $controller-dispatch-acceptance 接续总控，只做计划、分发和验收，按任务难度选择模型，保护上下文并持续推进已授权工作。"

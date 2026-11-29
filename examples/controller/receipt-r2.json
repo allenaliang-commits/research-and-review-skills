@@ -1,0 +1,7 @@
+{
+  "file": "r2.json",
+  "sha256": "741fc8c0f8b425daecd2e086b5692b36026bf9c8cfb25819358ea728bd1a8551",
+  "expected_seats": 12,
+  "actual_seats": 12,
+  "passed": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "X 雷达｜九语种原件搜索"
+  short_description: "跨九语种追查公开原件，从专题短索引续查、去重、补证并按授权落稿"
+  default_prompt: "用 $multilingual-evidence-radar 查这个类目，先看已有主题索引，再核实本轮需要的增量。"
