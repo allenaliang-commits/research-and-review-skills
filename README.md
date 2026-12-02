@@ -2,7 +2,7 @@
 
 **X 雷达**让你围绕任意主题跨语言搜索公开资料，追到能核对的原始来源，下次沿着已有结果继续查。你可以用它找停产相机的原厂说明书、查一段采访的最早出处，或了解一门工艺在当地叫什么。
 
-**总控**用于协作交付：分发任务、核对提交件的版本和验证结果，把缺少证据的项目交回返修。
+**总控**用于协作交付：分发任务、核对提交件的版本和验证结果，把缺少证据的项目交回返修。长任务换班时，1.5.0 版要求旧班交代停在哪里，新班明确先接哪一件。[安全换班与接班派单](.agents/skills/controller-dispatch-acceptance/references/context.md#安全换班与接班派单)
 
 Two independent skills for multilingual source research and evidence-based task acceptance. Examples and instructions are in Chinese.
 
@@ -27,7 +27,7 @@ Two independent skills for multilingual source research and evidence-based task 
 
 ## 随包示例的实测结果
 
-在 Windows 的全新 Codex 桌面会话中，测试提示只描述任务。会话查询练习项目的技能目录，依次选中并完整读取两份 `SKILL.md`。从实际读取内容算出的 SHA-256（文件摘要）均与候选包对应文件一致。
+以下宿主试用记录来自 RC4（总控版本为 `0.1.0-preview.1`）。在 Windows 的全新 Codex 桌面会话中，测试提示只描述任务。会话查询练习项目的技能目录，依次选中并完整读取两份 `SKILL.md`。从实际读取内容算出的 SHA-256（文件摘要）均与候选包对应文件一致。
 
 | 示例 | 可复现的结果 |
 |---|---|
